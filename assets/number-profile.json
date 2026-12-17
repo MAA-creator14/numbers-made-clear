@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "default_help_mode": "ask",
+  "show_exact": "on_request",
+  "representations": {
+    "percentages":          { "preferred": ["words", "visual", "exact"], "avoid": ["analogy"] },
+    "large_amounts":        { "preferred": ["rounded", "analogy", "exact"], "avoid": [] },
+    "change_over_time":     { "preferred": ["words", "visual", "exact"], "avoid": [] },
+    "ratios_and_fractions": { "preferred": ["analogy", "words", "exact"], "avoid": [] },
+    "time_and_dates":       { "preferred": ["words", "exact"], "avoid": [] }
+  },
+  "anchors": [
+    { "label": "team monthly budget", "value": "about £50k", "source": "user" },
+    { "label": "a coffee", "value": "£3.50", "source": "user" }
+  ],
+  "concepts": [
+    { "name": "percent vs percentage points", "status": "struggling", "seen": 3 }
+  ],
+  "help_mode_log": { "just_tell_me": 7, "walk_me_through": 3 },
+  "notes": ["Prefers bars over number lines", "Likes the verdict first in sense-checks"]
+}
